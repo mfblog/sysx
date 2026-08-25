@@ -6,7 +6,7 @@ A Simple Command-Line Tool for Running Commands as Systemd Services
 
 ## Overview
 
-sysx is a lightweight command-line tool written in Go that simplifies running commands as systemd services on Linux. It automatically creates a systemd service file for any command you want to run in the background and manages the service using systemctl.
+sysx is a lightweight command-line tool written in C that simplifies running commands as systemd services on Linux. It automatically creates a systemd service file for any command you want to run in the background and manages the service using systemctl.
 
 ## Features
 
@@ -39,10 +39,14 @@ tar -xzf sysx-*-linux-*.tar.gz
 sudo mv sysx /usr/local/bin
 ```
 
-### Via Go
+### Build from Source
+
+Requires a C23 compiler (GCC 13+):
 
 ```shell
-go install github.com/krau/sysx@latest
+git clone https://github.com/krau/sysx
+cd sysx
+sudo make install
 ```
 
 ## Usage

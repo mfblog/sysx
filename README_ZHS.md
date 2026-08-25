@@ -6,7 +6,7 @@
 
 ## 概述
 
-sysx 是一个用 Go 编写的简单的命令行工具，简化了在 Linux 上将命令作为 systemd 服务运行的过程。它会自动生成任何你想要在后台运行的命令的 systemd 服务文件，并使用 systemctl 管理服务。
+sysx 是一个用 C 编写的简单的命令行工具，简化了在 Linux 上将命令作为 systemd 服务运行的过程。它会自动生成任何你想要在后台运行的命令的 systemd 服务文件，并使用 systemctl 管理服务。
 
 ## 特性
 
@@ -39,10 +39,14 @@ tar -xzf sysx-*-linux-*.tar.gz
 sudo mv sysx /usr/local/bin
 ```
 
-### 通过 Go 安装
+### 从源码构建
+
+需要 C23 编译器（GCC 13+）：
 
 ```shell
-go install github.com/krau/sysx@latest
+git clone https://github.com/krau/sysx
+cd sysx
+sudo make install
 ```
 
 ## 使用
